@@ -33,6 +33,9 @@
 
 (나는 public/javascripts 폴더에 있는 main.js 에 있는 파일을 public 폴더에 main_bundle.js파일로 만들겠다 라고 지정해줌..)
 
++ ```$npm run start```
++ ▲그리고 최종적으로 서버 실행
+
 
 <br>
 <br>
