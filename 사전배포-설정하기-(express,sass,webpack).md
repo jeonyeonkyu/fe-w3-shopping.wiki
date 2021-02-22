@@ -47,7 +47,7 @@
 
 + 그래서 ```$npm run start``` 명령어 사용시 한번에 3개가 자동으로 실행되게 하였다
 
-![image](https://user-images.githubusercontent.com/61257242/108720060-af686a80-7563-11eb-9c19-16dc03cea166.png)
+![image](https://user-images.githubusercontent.com/61257242/108721603-877a0680-7565-11eb-8140-dce8c39d995d.png)
 
 + 방법은 package.json의 설정을 이렇게 바꾸는 것이다
 + 이렇게 하면 ```$npm run start``` 명령어 하나면 된다
