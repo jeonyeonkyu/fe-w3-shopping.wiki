@@ -47,5 +47,6 @@
 ![image](https://user-images.githubusercontent.com/61257242/108720060-af686a80-7563-11eb-9c19-16dc03cea166.png)
 
 방법은 package.json의 설정을 이렇게 바꾸는 것이다
+이렇게 하면
 
 ### (～￣▽￣)～
