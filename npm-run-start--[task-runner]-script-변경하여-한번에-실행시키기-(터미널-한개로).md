@@ -1,4 +1,4 @@
-## npm run start 시에 한번에 자동 watch하기 (sass 컴파일, webpack 번들링, 서버 실행)
+## npm run start 시에 터미널 한개로 한번에 자동 watch하기 (sass 컴파일, webpack 번들링, 서버 실행)
 
 + 이전 포스팅에서 npm run start시에 한번에 묶어서 실행이 되게 하였는데 watch가 되지 않아 계속 서버를 껏다가 켰었다
 
@@ -68,3 +68,12 @@ concurrently를 설치하였다
 
 ![image](https://user-images.githubusercontent.com/61257242/108872238-4e14ca00-763d-11eb-89a0-321add5f38e6.png)
 
+<br>
+
++ 실행되는 화면
+
+![bandicam-2021-02-24-01-15-51-311](https://user-images.githubusercontent.com/61257242/108873002-1c503300-763e-11eb-9daf-c10e1c2aba5c.gif)
+
++ 5초 뒤 종료하였다 (종료하기 전 상태는 scss, js, html이 수정되면 자동 반영이 된다)
++  GoodBye Beemo World~!! 가 출력되는걸 볼 수 있다
+(～￣▽￣)～
